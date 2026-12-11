@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --font-editorial: "Viaoda Libre", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Alex Brush", "Cormorant Garamond", cursive;
+  --font-cormorant: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --bg-ivory: #fffbf5;
+  --bg-sand: #f4efe6;
+  --bg-canopy: #163a24;
+  --bg-moss: #1f5032;
+  --ink-primary: #1a241d;
+  --ink-muted: #57635a;
+  --accent-brass: #e69419;
+  --accent-brass-light: #f3b141;
+  --accent-ember: #b96028;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-sand: var(--bg-sand);
+  --color-canopy: var(--bg-canopy);
+  --color-moss: var(--bg-moss);
+  --color-ink: var(--ink-primary);
+  --color-muted: var(--ink-muted);
+  --color-brass: var(--accent-brass);
+  --color-brass-light: var(--accent-brass-light);
+  --color-ember: var(--accent-ember);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-ivory);
+    color: var(--ink-primary);
+    overflow-x: clip;
+  }
+
+  body {
+    width: 100%;
+    background-color: var(--bg-ivory);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--bg-canopy);
+    color: #fffbf5;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--bg-canopy);
+    outline-offset: 3px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-display {
+  font-family: var(--font-cormorant);
+}
+
+.editorial-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.polaroid-card {
+  background: #ffffff;
+  box-shadow: 0 18px 38px rgba(22, 58, 36, 0.13), 0 4px 12px rgba(22, 58, 36, 0.07);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.polaroid-card:hover {
+  box-shadow: 0 28px 54px rgba(22, 58, 36, 0.22), 0 8px 18px rgba(22, 58, 36, 0.1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
