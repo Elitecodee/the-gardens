@@ -71,10 +71,6 @@ export const metadata: Metadata = {
     description: SITE_INFO.description,
     images: ["/images/space-1.jpg"],
   },
-  icons: {
-    icon: "/images/logo.png",
-    apple: "/images/logo.png",
-  },
 };
 
 const jsonLd = buildGlobalGraphSchema();

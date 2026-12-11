@@ -578,6 +578,16 @@ export default function ReservationsClient() {
                   </div>
                 ))}
               </div>
+
+              <div className="overflow-hidden rounded-2xl border border-canopy/15 pt-1">
+                <iframe
+                  title="The Garden Ikoyi — No. 8 Bayo Kuku Road, Ikoyi, Lagos"
+                  src="https://maps.google.com/maps?q=No%208%20Bayo%20Kuku%20Road%2C%20Ikoyi%2C%20Lagos%2C%20Nigeria&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="h-52 w-full border-0"
+                />
+              </div>
             </div>
           </div>
         </div>
